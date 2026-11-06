@@ -2,3 +2,5 @@ title: comuse
 theme: jekyll-theme-primer
 url: https://b10creation.github.io
 baseurl: ""
+
+# Keep comuse/assets/css/style.css for cached HTML from the former project site.
